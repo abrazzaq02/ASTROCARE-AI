@@ -4,8 +4,6 @@ ASTROCARE AI Project
 
 **A crew-health research prototype for missions beyond Earth orbit.** SITARAX brings fictional crew telemetry, explainable trend checks, NASA space-weather context and a hands-on mission simulator into one existing React + FastAPI application.
 
-**Project created:** November 15, 2026.
-
 > **Important:** This is a hackathon demonstration, not NASA software, medical advice, a validated clinical tool, or a radiation dosimeter. Every crew member and vital sign shown by this demo is fictional and labeled **SIMULATED**. NASA environmental data and research references are shown separately, with their limitations.
 
 ## What makes the demo useful
