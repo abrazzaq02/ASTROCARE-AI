@@ -1,4 +1,6 @@
-# SITARAX ASTROCARE · Mission Control
+# ASTROCARE-AI — SITARAX ASTROCARE · Mission Control
+
+ASTROCARE AI Project
 
 **A crew-health research prototype for missions beyond Earth orbit.** SITARAX brings fictional crew telemetry, explainable trend checks, NASA space-weather context and a hands-on mission simulator into one existing React + FastAPI application.
 
