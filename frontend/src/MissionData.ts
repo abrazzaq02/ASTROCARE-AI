@@ -5,7 +5,7 @@ export type Measurement = {astronaut_id:string; timestamp_utc:string; source:str
 export type Assessment = {status:string;severity:string;reasons:{metric:string;rule:string;detail:string;observed?:number;baseline?:number}[];action:string;disclaimer?:string};
 export type Summary = {astronaut_id:string;latest:Measurement|null;risk:Assessment|null;count:number;baseline:Record<string,number>;last_7_days:Measurement[];provenance:string};
 export type MissionAlert = {id:string;timestamp_utc:string;severity:string;title:string;description:string;action:string;acknowledged:boolean;source:string;reasons?:Assessment['reasons']};
-async function request<T>(path:string, init?:RequestInit):Promise<T>{const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),7000);try{const r=await fetch(`${API}${path}`,{...init,signal:controller.signal});if(!r.ok)throw new Error(`API ${r.status}: ${path}`);return await r.json() as T}finally{clearTimeout(timeout)}}
+async function request<T>(path:string, init?:RequestInit):Promise<T>{const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),30000);try{const r=await fetch(`${API}${path}`,{...init,signal:controller.signal});if(!r.ok)throw new Error(`API ${r.status}: ${path}`);return await r.json() as T}finally{clearTimeout(timeout)}}
 export function getSummary(){return request<Summary>(`/api/health/summary/${CREW_ID}`)}
 export function getReadings(limit=90){return request<Measurement[]>(`/api/health/readings/${CREW_ID}?limit=${limit}`)}
 export function getAlerts(){return request<MissionAlert[]>(`/api/alerts/${CREW_ID}`)}
