@@ -1,0 +1,16 @@
+fastapi>=0.110,<1
+uvicorn>=0.27,<1
+pydantic>=2.6,<3
+python-dotenv>=1,<2
+httpx>=0.27,<1
+pytest>=8,<10
+scikit-learn>=1.3,<2
+numpy>=1.24,<3
+firebase-admin>=6.4,<8
+pandas>=2.1,<3
+scipy>=1.11,<2
+wfdb>=4.1,<5
+reportlab>=4.2,<5
+
+# Optional cloud explanation provider (core monitoring works offline)
+google-genai>=1.0,<2

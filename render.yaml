@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: sitarax-astrocare-api
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    disk:
+      name: sitarax-astrocare-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: ENVIRONMENT
+        value: production
+      - key: DATABASE_MODE
+        value: sqlite
+      - key: DATABASE_PATH
+        value: /var/data/astrocare.sqlite3
+      - key: AUTH_MODE
+        value: demo
+      - key: FRONTEND_ORIGINS
+        sync: false
+      - key: NASA_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        sync: false

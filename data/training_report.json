@@ -1,0 +1,16 @@
+{
+  "training_dataset": "ASTROCARE-DEMO-V1",
+  "training_origin": "SIMULATED ONLY",
+  "samples": 90,
+  "features": [
+    "heart_rate_bpm",
+    "spo2_percent",
+    "sleep_duration_hours",
+    "stress_score",
+    "activity_minutes"
+  ],
+  "anomalies_flagged": 8,
+  "method": "IsolationForest",
+  "medical_validation": "NONE",
+  "warning": "Not a medical risk model; labels are not clinical ground truth."
+}

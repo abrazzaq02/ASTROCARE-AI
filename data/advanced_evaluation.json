@@ -1,0 +1,38 @@
+{
+  "evaluation": "synthetic_controlled_injections_only",
+  "scope": "Robust median/MAD single metric; no medical test or subject-independent real model evaluation",
+  "tests": {
+    "steady": {
+      "expected": "stable",
+      "observed": "stable",
+      "robust_z": -0.337
+    },
+    "injected_upward": {
+      "expected": "review",
+      "observed": "review",
+      "robust_z": 19.223
+    },
+    "injected_downward": {
+      "expected": "review",
+      "observed": "review",
+      "robust_z": -19.897
+    },
+    "missing": {
+      "expected": "unassessable",
+      "observed": "unassessable",
+      "robust_z": null
+    },
+    "suspect": {
+      "expected": "unassessable",
+      "observed": "unassessable",
+      "robust_z": null
+    }
+  },
+  "matches": 5,
+  "total": 5,
+  "limitations": [
+    "Deliberately simple patterns; no claim of clinical accuracy",
+    "CUSUM and EWMA exposed as experimental methods",
+    "Research-model WESAD macro F1, recall, precision remain untested"
+  ]
+}
