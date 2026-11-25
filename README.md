@@ -38,9 +38,7 @@ npm ci
 npm run dev
 ```
 
-Open the app at <http://127.0.0.1:5173/> and API documentation at <http://127.0.0.1:8000/docs>. After installing dependencies, `RUN_WINDOWS.bat` can launch both services.
 
-`backend\.env` accepts an optional `NASA_API_KEY` (without it, NASA’s shared `DEMO_KEY` may be rate-limited). Gemini is optional: configure both `GEMINI_API_KEY` and `GEMINI_MODEL` in the backend environment. **Never put API secrets in the frontend.**
 
 ## GitHub and deployment
 
