@@ -137,3 +137,14 @@ To try PWA/offline behavior, visit once online using the production preview, the
 - Rule thresholds and baseline analysis are not medically validated or NASA-approved. The 3D anatomy view is illustrative.
 - Local demo authentication and SQLite are not appropriate for deployment with real medical data. Offline records are unencrypted.
 - Optional Gemini operation requires the user’s own valid credentials and has not been represented as an always-available feature.
+## Project Structure
+
+- `backend/` - Backend code
+- `frontend/` - Frontend code
+- `data/` - Project data
+- `docs/` - Project documentation
+
+## Contributors
+
+- [@abrazzaq02](https://github.com/abrazzaq02) - Project Owner
+- [@yasirhafeez10](https://github.com/yasirhafeez10) - Collaborator
